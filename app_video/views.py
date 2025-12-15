@@ -6,9 +6,6 @@ User = get_user_model()
 
 @login_required
 def select_user_video_view(request):
-    if request.method == 'POST':
-        user_id = request.POST.get('user_id')
-        return redirect('video_call', user_id=user_id)
     users = User.objects.exclude(id=request.user.id)
     return render(request, 'app_video/select_user_video.html', {'users': users})
 

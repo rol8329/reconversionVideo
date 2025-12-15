@@ -1,19 +1,6 @@
-{% extends "app_accueil/base.html" %}
-{% block title %}Video Call{% endblock %}
+{% extends 'app_accueil/base.html' %}
 
 {% block content %}
-    <h2>Video Call with {{ peer.username }}</h2>
-    <video id="local-video" autoplay playsinline></video>
-    <video id="remote-video" autoplay playsinline></video>
-
-    <div>
-        <button id="mic-btn">Mute Mic</button>
-        <button id="cam-btn">Hide Cam</button>
-        <button id="record-btn">Record</button>
-        <button id="hangup-btn">Hang Up</button>
-    </div>
-
-    <script>
-        // WebRTC logic will go here
-    </script>
+<div id="video-grid"></div>
+<script src="{% static 'app_video/js/video_chat.js' %}"></script>
 {% endblock %}
