@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report</title>
+    {% load static %}
+    <link rel="stylesheet" type="text/css" href="{% static 'app_report/css/style.css' %}">
+</head>
+<body>
+
+    <div id="report-container">
+        <div id="report-header">
+            <h1>Project Report</h1>
+            <p>Date: October 26, 2023</p>
+        </div>
+
+        <div id="report-content">
+            <div class="report-section">
+                <h2>Section 1: Introduction</h2>
+                <p>This is the introduction to the report.</p>
+            </div>
+            <div class="report-section">
+                <h2>Section 2: Data Analysis</h2>
+                <p>Here is the data analysis...</p>
+                <div class="chart-placeholder"></div>
+            </div>
+            <div class="report-section">
+                <h2>Section 3: Conclusion</h2>
+                <p>This is the conclusion of the report.</p>
+            </div>
+        </div>
+
+        <div id="report-footer">
+            <p>&copy; 2023 My Company</p>
+        </div>
+    </div>
+
+</body>
+</html>

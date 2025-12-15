@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Video Chat</title>
+    {% load static %}
+    <link rel="stylesheet" type="text/css" href="{% static 'app_video/css/style.css' %}">
+</head>
+<body>
+
+    <h1>Video Chat</h1>
+
+    <div id="main-container">
+        <div id="video-wrapper">
+            {% include 'app_video/video.html' %}
+        </div>
+        <div id="other-features">
+            <!-- Other features will be added here -->
+        </div>
+    </div>
+
+    <div id="size-controls">
+        <button id="full-screen-btn">Full Screen</button>
+        <button id="half-screen-btn">Half Screen</button>
+        <button id="quarter-screen-btn">Quarter Screen</button>
+    </div>
+
+    <script src="{% static 'app_video/js/video_chat.js' %}"></script>
+
+</body>
+</html>

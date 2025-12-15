@@ -1,0 +1,72 @@
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+#doc-container {
+    display: flex;
+    height: 100vh;
+}
+
+#doc-sidebar {
+    width: 250px;
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+#doc-sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+#doc-sidebar ul li a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+#doc-sidebar ul li a:hover {
+    background-color: #555;
+}
+
+#doc-content {
+    flex-grow: 1;
+    padding: 40px;
+    overflow-y: auto;
+}
+
+h2 {
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+    margin-top: 40px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+/* Custom Scrollbar */
+#doc-content::-webkit-scrollbar, #doc-sidebar::-webkit-scrollbar {
+    width: 8px;
+}
+
+#doc-content::-webkit-scrollbar-track, #doc-sidebar::-webkit-scrollbar-track {
+    background: #f4f4f4;
+}
+
+#doc-content::-webkit-scrollbar-thumb, #doc-sidebar::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 4px;
+}
+
+#doc-content::-webkit-scrollbar-thumb:hover, #doc-sidebar::-webkit-scrollbar-thumb:hover {
+    background-color: #aaa;
+}

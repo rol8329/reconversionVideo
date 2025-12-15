@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Whiteboard</title>
+    {% load static %}
+    <link rel="stylesheet" type="text/css" href="{% static 'app_whiteboard/css/style.css' %}">
+</head>
+<body>
+
+    <div id="whiteboard-container">
+        <div id="toolbar">
+            <button id="pen-tool">Pen</button>
+            <button id="eraser-tool">Eraser</button>
+            <input type="color" id="color-picker">
+        </div>
+        <canvas id="whiteboard-canvas"></canvas>
+    </div>
+
+</body>
+</html>

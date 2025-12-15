@@ -1,3 +1,6 @@
 from django.shortcuts import render
 
-# Create your views here.
+def chatroom(request, room_name):
+    return render(request, 'app_chat/chatroom.html', {
+        'chatroom_name': room_name
+    })
